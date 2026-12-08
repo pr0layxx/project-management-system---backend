@@ -1,0 +1,23 @@
+{
+  "name": "project-management-backend",
+  "version": "1.0.0",
+  "description": "Backend focused learning proeject in node js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "project",
+    "project",
+    "management",
+    "system",
+    "backend"
+  ],
+  "author": "Prolay",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.10.2"
+  }
+}
